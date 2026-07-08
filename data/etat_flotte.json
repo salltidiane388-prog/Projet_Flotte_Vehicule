@@ -1,0 +1,17 @@
+{
+    "agence": "Dakar Auto Location",
+    "vehicules": [
+        {
+            "immatriculation": "DK-1234-A",
+            "statut": "DISPONIBLE"
+        },
+        {
+            "immatriculation": "DK-5678-B",
+            "statut": "EN_MAINTENANCE"
+        },
+        {
+            "immatriculation": "DK-9012-C",
+            "statut": "LOUE"
+        }
+    ]
+}
